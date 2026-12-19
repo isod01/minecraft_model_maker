@@ -1,0 +1,19 @@
+[project]
+name = "pokemc"
+version = "0.1.0"
+description = "Read map data from your own Pokemon HeartGold/SoulSilver ROM and turn it into Minecraft worlds"
+requires-python = ">=3.10"
+dependencies = ["ndspy>=4.0"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.scripts]
+pokemc = "pokemc.cli:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["pokemc"]
