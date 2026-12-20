@@ -2,7 +2,7 @@
 name = "pokemc"
 version = "0.1.0"
 description = "Read map data from your own Pokemon HeartGold/SoulSilver ROM and turn it into Minecraft worlds"
-requires-python = ">=3.10"
+requires-python = ">=3.11"
 dependencies = ["ndspy>=4.0"]
 
 [project.optional-dependencies]

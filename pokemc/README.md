@@ -6,6 +6,8 @@ This is step 1 of the plan: read the ROM and list every map. Your ROM never goes
 
 ## Install
 
+Needs Python 3.11 or newer.
+
 ```
 cd pokemc
 pip install -e .        # or: pip install ndspy
