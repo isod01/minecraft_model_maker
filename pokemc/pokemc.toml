@@ -1,0 +1,9 @@
+# Settings shared by every pokemc step. Copy and edit, then pass with --config.
+
+[minecraft]
+# The "dial": how many Minecraft blocks one Pokemon tile becomes (per side).
+# 1 = one block per tile. Used by the generator (step 5); listed here so every
+# step agrees on it.
+scale = 1
+# Target game. Only "java" is planned for now.
+edition = "java"
